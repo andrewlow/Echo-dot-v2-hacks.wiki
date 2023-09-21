@@ -1,0 +1,5 @@
+* [The github repo for this project](https://github.com/andrewlow/Echo-dot-v2-hacks)
+* [EchoCLI - rooting your echo](https://github.com/Dragon863/EchoCLI)
+* [Teardown of the Echo Dot v2](https://www.allaboutcircuits.com/news/teardown-tuesday-amazon-echo-dot-v2/)
+* [XDA Echo Dot v2 OTA URLs](https://forum.xda-developers.com/t/echo-dot-2nd-gen-ota-urls.4547353/)
+* [Hackaday article that started this journey](https://hackaday.com/2023/07/22/root-on-an-amazon-echo-dot/)
