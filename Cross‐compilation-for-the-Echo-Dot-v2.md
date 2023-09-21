@@ -31,5 +31,5 @@ Go back to your dropbear folder. Now run `./configure --host armv7l  --enable-st
 Some caveats:
 
 * For now, we are creating statically linked binaries just because that's easier and doesn't involve managing shared libraries on the device yet. 
-* `dropbear -h` prints out help, but just dropbear exits immediately - I haven't yet configured keys or figured out how to run it properly, so I don't know if it actually works.
+* `dropbear -h` prints out help, but just `dropbear` exits immediately - I haven't yet configured keys or figured out how to run it properly, so I don't know if it actually works.
 * To run in the background we might need nohup - but that's included in busybox and the EchoCLI homeassistant.py pushes busybox to the device for exactly that same reason.
