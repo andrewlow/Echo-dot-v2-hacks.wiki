@@ -20,7 +20,7 @@ Next, in a folder that gets mapped into the dockcross container, unpack the drop
 
 At this point it's easier just to shell into the dockcross container using `./dockcross-linux-armv7l-musl bash`. If you try to run `./configure` in the dropbear folder, it complains that you're not cross compiling. So use `./configure --host armv7l --enable-static`. This will get further. At some point, it will complain that zlib is not found. So let's fix that!
 
-The "toolchain" that dockcross uses is called musl ([musl.cc](https://musl.cc/), which is a simple lightweight implementation of the libc API. It comes with pre-built binary zips, which is what dockcross pulls in to create the cross-compile environment. But if you're using a library that's not in there, you're out of luck. zlib is not in there.
+The "toolchain" that dockcross uses is called [musl](https://musl.cc/), which is a simple lightweight implementation of the libc API. It comes with pre-built binary zips, which is what dockcross pulls in to create the cross-compile environment. But if you're using a library that's not in there, you're out of luck. zlib is not in there.
 
 I thought of just pulling libz.a/zlib.h from a debian package, but then I thought, if we're going to do this, let's do it right. Hopefully dropbear doesn't have any more dependencies, and we need to learn how to do this anyway. So, let's get zlib 1.3 from [https://www.zlib.net/zlib-1.3.tar.gz](https://www.zlib.net/zlib-1.3.tar.gz) and compile it for real. Download and unpack. Just ./configure and make. Now you have libz.a in arm format, zlib.h, and zconf.h.
 
